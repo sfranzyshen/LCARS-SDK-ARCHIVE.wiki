@@ -1,6 +1,6 @@
 ### 16323.311
 
-* [Home](https://github.com/sfranzyshen/LCARS-SDK-ARCHIVE/wiki/16323.311-Home.md)
+* [Home](https://github.com/sfranzyshen/LCARS-SDK-ARCHIVE/wiki/16323.311-Home)
 * [$.createObject({});](https://github.com/sfranzyshen/LCARS-SDK-ARCHIVE/wiki/16323.311-$.createObject({});.md)
 * [$.hasAttr();](https://github.com/sfranzyshen/LCARS-SDK-ARCHIVE/wiki/16323.311-$.hasAttr();.md)
 * [$.hideObject({});](https://github.com/sfranzyshen/LCARS-SDK-ARCHIVE/wiki/16323.311-$.hideObject({});.md)
